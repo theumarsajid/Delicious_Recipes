@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Contact Us | Delicious Recipe</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+<body>
+    <header>
+        <div class="container">
+            <h1 class="logo">Delicious Recipe</h1>
+            <nav>
+                <div class="menu-icon hamburger">&#9776;</div>
+                <ul class="nav_list">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="recipes.html">Recipes</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main class="inner-page">
+        <section class="page-banner">
+                <div>
+                    <p class="eyebrow">We would love to hear from you</p>
+                    <h2>Let's get in touch</h2>
+                    <p>Have a question, suggestion, or a recipe to share? Send us a message.</p>
+                </div>
+        </section>
+        <section class="contact-layout content-wrap">
+            <div class="contact-details">
+                    <p class="eyebrow">Contact us</p>
+                    <h2>Get in touch</h2>
+                    <p>Use the form to send us your feedback or questions. We appreciate hearing from fellow food lovers.</p>
+                <div class="contact-detail"><span class="contact-icon">&#9993;</span>
+                    <div>
+                        <h3>Email</h3>
+                        <p>hello@deliciousrecipe.com</p>
+                    </div>
+                </div>
+                <div class="contact-detail"><span class="contact-icon">&#128205;</span>
+                    <div>
+                        <h3>Location</h3>
+                        <p>Karachi, Pakistan</p>
+                    </div>
+                </div>
+                <div class="contact-detail"><span class="contact-icon">&#9200;</span>
+                    <div>
+                        <h3>Response time</h3>
+                        <p>We aim to respond as soon as possible.</p>
+                    </div>
+                </div>
+            </div>
+            <form class="contact-form" action="#" method="post">
+                <h2>Send us a message</h2>
+                <label for="name">Your Name</label>
+                <input type="text" id="name" name="name" placeholder="Enter your name" required>
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" name="subject" placeholder="What is this about?" required>
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+                <button type="submit">Send Message</button>
+                <p class="form-note">This is a front-end demonstration form; it does not send messages to a server.</p>
+            </form>
+        </section>
+    </main>
+<footer id="footer"><p>&copy; 2026 Delicious Recipes</p></footer>
+
+<script>
+    const menuButton = document.querySelector('.menu-icon');
+    const navList = document.querySelector('.nav_list');
+    if (menuButton && navList) {
+        menuButton.addEventListener('click', () => navList.classList.toggle('show'));
+    }
+</script>
+
+</body>
+</html>

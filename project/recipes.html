@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Recipes | Delicious Recipe</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header>
+            <div class="container">
+                <h1 class="logo">Delicious Recipe</h1>
+                <nav>
+                    <div class="menu-icon hamburger">&#9776;</div>
+                    <ul class="nav_list">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="recipes.html" class="active">Recipes</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+        <main class="inner-page">
+            <section class="page-banner">
+                <div>
+                    <p class="eyebrow">Find your next favorite</p>
+                    <h2>Explore our recipes</h2>
+                    <p>From comforting classics to flavors from around the world.</p>
+                </div>
+            </section>
+            <section class="recipes page-recipes">
+                <h1>Our Recipe Collection</h1>
+                <p class="section-intro">A world of flavor, one dish at a time.</p>
+                <div class="recipes_section">
+                    <article class="recipe_card">
+                        <img src="images/Indian Butter Chicken & Garlic Naan.jpeg" alt="Indian Butter Chicken &amp; Garlic Naan">
+                        <div class="recipe-info">
+                            <span class="recipe-time">45 min</span>
+                            <h2>Indian Butter Chicken &amp; Garlic Naan</h2>
+                            <p>Tender chicken in a creamy tomato-butter sauce, served with warm garlic naan.</p>
+                        </div>
+                    </article>
+                    
+                    <article class="recipe_card">
+                        <img src="images/Italian Neapolitan Margherita Pizza.jpeg" alt="Italian Neapolitan Margherita Pizza">
+                        <div class="recipe-info">
+                            <span class="recipe-time">35 min</span>
+                            <h2>Italian Neapolitan Margherita Pizza</h2>
+                            <p>Wood-fired style dough topped with tomato, mozzarella, fresh basil, and olive oil.</p>
+                        </div>
+                    </article>
+                    
+                    <article class="recipe_card">
+                        <img src="images/Japanese Sushi & Sashimi Platter.jpeg" alt="Japanese Sushi &amp; Sashimi Platter">
+                        <div class="recipe-info">
+                            <span class="recipe-time">50 min</span>
+                            <h2>Japanese Sushi &amp; Sashimi Platter</h2>
+                            <p>A colorful selection of sushi rolls and fresh sashimi served with classic accompaniments.</p>
+                        </div>
+                    </article>
+                    
+                    <article class="recipe_card">
+                        <img src="images/Mexican Tacos al Pastor.jpeg" alt="Mexican Tacos al Pastor">
+                        <div class="recipe-info">
+                            <span class="recipe-time">30 min</span>
+                            <h2>Mexican Tacos al Pastor</h2>
+                            <p>Warm tortillas filled with marinated meat, pineapple, onion, cilantro, and salsa.</p>
+                        </div>
+                    </article>
+                    
+                    <article class="recipe_card">
+                        <img src="images/Spanish Seafood Paella.jpeg" alt="Spanish Seafood Paella">
+                        <div class="recipe-info">
+                            <span class="recipe-time">55 min</span>
+                            <h2>Spanish Seafood Paella</h2>
+                            <p>Saffron-infused rice cooked with prawns, mussels, and a delicious mix of seafood.</p>
+                        </div>
+                    </article>
+                    
+                    <article class="recipe_card">
+                        <img src="images/vietnamese-pho.jpeg" alt="Vietnamese Beef Phở">
+                        <div class="recipe-info">
+                            <span class="recipe-time">60 min</span>
+                            <h2>Vietnamese Beef Phở</h2>
+                            <p>A fragrant broth with rice noodles, tender beef, fresh herbs, bean sprouts, and lime.</p>
+                        </div>
+                    </article>
+                    
+                    <article class="recipe_card">
+                        <img src="images/Moroccan Chicken Tagine.jpeg" alt="Moroccan Chicken Tagine">
+                        <div class="recipe-info">
+                            <span class="recipe-time">70 min</span>
+                            <h2>Moroccan Chicken Tagine</h2>
+                            <p>Slow-braised chicken with warming spices, ginger, olives, and a touch of citrus.</p>
+                        </div>
+                    </article>
+                    
+                    <article class="recipe_card">
+                        <img src="images/Thai Shrimp Pad Thai.jpeg" alt="Thai Shrimp Pad Thai">
+                        <div class="recipe-info">
+                            <span class="recipe-time">25 min</span>
+                            <h2>Thai Shrimp Pad Thai</h2>
+                            <p>Stir-fried rice noodles with shrimp, vegetables, peanuts, and tangy tamarind sauce.</p>
+                        </div>
+                    </article>
+                    
+                </div>
+            </section>
+        </main>
+
+        <footer id="footer">
+            <p>&copy; 2026 Delicious Recipes</p>
+        </footer>
+
+<script>
+    const menuButton = document.querySelector('.menu-icon');
+    const navList = document.querySelector('.nav_list');
+    if (menuButton && navList) {
+        menuButton.addEventListener('click', () => navList.classList.toggle('show'));
+    }
+</script>
+
+    </body>
+</html>
