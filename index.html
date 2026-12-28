@@ -72,20 +72,20 @@
                 <a href="#">View Recipe</a>
             </div>
             <div class="recipe_card">
-                <img src="images/Vietnamese Beef Phở (Phở Bò).jpeg" alt="6">
+                <img src="images/vietnamese-pho.jpeg" alt="6">
                 <h2>Vietnamese Beef Phở (Phở Bò)</h2>
                 <p>Fragrant spiced broth with flat rice noodles, tender beef slices, fresh herbs, bean sprouts, chilis, and lime.</p>
                 <a href="#">View Recipe</a>
             </div>
             <div class="recipe_card">
                 <img src="images/Moroccan Chicken Tagine.jpeg" alt="7">
-                <h2>Vietnamese Beef Phở (Phở Bò)</h2>
+                <h2>Moroccan Chicken Tagine</h2>
                 <p>Slow-braised chicken thighs simmered with saffron, ginger, turmeric, green olives, and tangy.</p>
                 <a href="#">View Recipe</a>
             </div>
             <div class="recipe_card">
                 <img src="images/Thai Shrimp Pad Thai.jpeg" alt="8">
-                <h2>Vietnamese Beef Phở (Phở Bò)</h2>
+                <h2>Thai Shrimp Pad Thai</h2>
                 <p>Stir-fried rice noodles tossed in a sweet-savory tamarind sauce with succulent shrimps.</p>
                 <a href="#">View Recipe</a>
             </div>
@@ -97,5 +97,14 @@
             <p>&copy; 2024 Delicious Recipes</p>
         </div>
     </footer>
+
+<script>
+    const menuButton = document.querySelector('.menu-icon');
+    const navList = document.querySelector('.nav_list');
+    if (menuButton && navList) {
+        menuButton.addEventListener('click', () => navList.classList.toggle('show'));
+    }
+</script>
+
 </body>
 </html>
