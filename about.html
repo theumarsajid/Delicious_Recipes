@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Recipe Website</title>
+    <title>About Us | Delicious Recipe</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -12,7 +12,7 @@
             <h1 class="logo">Delicious Recipe</h1>
             <nav>
                 <div class="menu-icon hamburger">&#9776;</div>
-                <ul class="nav_list"> 
+                <ul class="nav_list">
                     <li><a href="index.html">Home</a></li>
                     <li><a href="about.html" class="active">About</a></li>
                     <li><a href="recipes.html">Recipes</a></li>
@@ -21,17 +21,55 @@
             </nav>
         </div>
     </header>
-
-    
-
-
-
-
-
-
-
-        <footer id="footer">
+    <main class="inner-page">
+    <section class="page-banner">
         <div>
-            <p>&copy; 2024 Delicious Recipes</p>
+            <p class="eyebrow">A little about us</p>
+            <h2>Good food brings people together.</h2>
+            <p>Discover the stories, flavors, and inspiration behind every recipe.</p>
         </div>
+    </section>
+    <section class="about-content content-wrap">
+        <div class="about-image">
+            <img src="images/our-story.jpg" alt="Fresh ingredients prepared for cooking">
+        </div>
+        <div class="about-copy">
+            <p class="eyebrow">Our story</p>
+            <h2>Welcome to <span class="light">Delicious Recipe</span></h2>
+            <p>We believe that cooking should be enjoyable, creative, and accessible to everyone. Delicious Recipe is a place to explore dishes from different cultures and find inspiration for your next meal.</p><p>From comforting classics to exciting new flavors, our collection is here to make your time in the kitchen more delicious.</p>
+        </div>
+    </section>
+    <section class="mission-section">
+        <div class="content-wrap mission-grid">
+            <div>
+                <p class="eyebrow">What we do</p>
+                <h2>Our mission</h2>
+                <p>Our mission is to make discovering and preparing delicious food simple. We bring recipes together in one place so home cooks can explore new ideas, learn about different cuisines, and share great meals.</p>
+            </div>
+            <img src="images/mission-ingredients.jpg" alt="Ingredients ready for a fresh recipe">
+        </div>
+    </section>
+    <section class="team-section content-wrap">
+        <img src="images/team.jpg" alt="People enjoying food together">
+        <div>
+            <p class="eyebrow">Why choose us</p>
+            <h2>Inspiration for every kitchen</h2>
+            <p>Explore a variety of international dishes, find ideas for everyday cooking, and enjoy a simple collection designed for food lovers. Whether you are a beginner or an experienced home cook, there is always something new to try.</p>
+            <a class="primary-link" href="recipes.html">Explore our recipes</a>
+        </div>
+    </section>
+    </main>
+    <footer id="footer">
+        <p>&copy; 2026 Delicious Recipes</p>
     </footer>
+
+    <script>
+    const menuButton = document.querySelector('.menu-icon');
+    const navList = document.querySelector('.nav_list');
+    if (menuButton && navList) {
+        menuButton.addEventListener('click', () => navList.classList.toggle('show'));
+    }
+</script>
+
+</body>
+</html>
