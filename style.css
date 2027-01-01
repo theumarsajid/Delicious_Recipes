@@ -224,3 +224,60 @@ footer{
 
 
 
+
+/* Shared styles for About, Recipes and Contact pages */
+.inner-page { min-height: calc(100vh - 120px); }
+.page-banner { min-height: 300px; padding: 70px 7%; display:flex; align-items:center; justify-content:center; text-align:center; color:#fff; background:linear-gradient(rgba(0,0,0,.58),rgba(0,0,0,.58)),url("images/hero-pasta.jpg") center/cover no-repeat; }
+.page-banner h2 { font-size:clamp(30px,5vw,46px); margin:10px 0; }
+.page-banner p { font-size:17px; }
+.eyebrow { color:rgb(245,37,9); text-transform:uppercase; letter-spacing:2px; font-size:13px!important; font-weight:700; margin-bottom:10px; }
+.content-wrap { width:88%; max-width:1100px; margin:0 auto; }
+.about-content,.team-section { display:grid; grid-template-columns:1fr 1fr; gap:45px; align-items:center; padding:65px 0; }
+.about-image img,.team-section img,.mission-grid img { width:100%; height:320px; object-fit:cover; border-radius:10px; box-shadow:0 5px 18px rgba(0,0,0,.12); }
+.about-copy h2,.mission-grid h2,.team-section h2,.contact-details h2 { font-size:30px; margin-bottom:16px; }
+.about-copy p,.mission-grid p,.team-section p,.contact-details>p { color:#555; line-height:1.8; margin-bottom:12px; }
+.mission-section { background:#fff0eb; padding:60px 0; }
+.mission-grid { display:grid; grid-template-columns:1fr 1fr; gap:45px; align-items:center; }
+.primary-link { display:inline-block; margin-top:12px; padding:12px 22px; border-radius:5px; background:rgb(245,37,9); color:#fff; text-decoration:none; }
+.page-recipes { padding-top:45px; }
+.section-intro { text-align:center; color:#666; margin:-18px 0 25px; }
+.recipe-info { padding:0 18px 18px; }
+.recipe-info h2 { padding:12px 0 8px; font-size:19px; }
+.recipe-info p { padding:0; font-size:15px; line-height:1.6; color:#555; }
+.recipe-time { display:inline-block; margin-top:15px; padding:5px 10px; border-radius:20px; background:#fff0eb; color:#d22d14; font-size:13px; font-weight:700; }
+.contact-layout { display:grid; grid-template-columns:.9fr 1.1fr; gap:55px; padding:65px 0; }
+.contact-detail { display:flex; align-items:center; gap:15px; margin-top:25px; }
+.contact-icon { width:42px; height:42px; display:grid; place-items:center; flex-shrink:0; border-radius:50%; background:#fff0eb; color:rgb(245,37,9); font-size:20px; }
+.contact-detail h3 { font-size:16px; margin-bottom:4px; }
+.contact-detail p { color:#666; font-size:14px; }
+.contact-form { background:#fff; padding:30px; border-radius:10px; box-shadow:0 4px 18px rgba(0,0,0,.09); }
+.contact-form h2 { margin-bottom:20px; font-size:24px; }
+.contact-form label { display:block; margin:13px 0 7px; font-weight:600; font-size:14px; }
+.contact-form input,.contact-form textarea { width:100%; padding:12px; border:1px solid #ccc; border-radius:5px; font:inherit; font-size:15px; }
+.contact-form textarea { resize:vertical; }
+.contact-form button { margin-top:18px; padding:12px 24px; border:0; border-radius:5px; background:rgb(245,37,9); color:#fff; font-size:15px; cursor:pointer; }
+.contact-form button:hover,.primary-link:hover { background:#c92b12; }
+.form-note { margin-top:12px; color:#777; font-size:12px; line-height:1.5; }
+@media(max-width:768px) {
+ .about-content,.team-section,.mission-grid,.contact-layout { grid-template-columns:1fr; gap:25px; }
+ .about-content,.team-section,.contact-layout { padding:40px 0; }
+ .page-banner { min-height:240px; padding:45px 6%; }
+ .about-image img,.team-section img,.mission-grid img { height:240px; }
+ .contact-form { padding:22px; }
+}
+
+@media screen and (max-width: 768px) {
+    header { position: relative; z-index: 10; }
+    nav ul.nav_list.show {
+        display: flex;
+        flex-direction: column;
+        position: absolute;
+        top: 60px;
+        right: 0;
+        width: 100%;
+        padding: 18px 5%;
+        background: #222121;
+        gap: 16px;
+    }
+    nav ul.nav_list.show li { display: block; margin: 0; }
+}
